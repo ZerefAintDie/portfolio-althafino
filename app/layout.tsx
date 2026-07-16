@@ -8,6 +8,9 @@ const jakarta = Plus_Jakarta_Sans({ subsets: ["latin"] });
 export const metadata = {
   title: "Althafino | Data Scientist & ML Engineer",
   description: "This is my portfolio website built with Next.js.",
+  icons: {
+    icon: "Logoku.svg",
+  }
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

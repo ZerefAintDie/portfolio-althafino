@@ -42,7 +42,7 @@ export default function ProjectsPage() {
 
   return (
     <div className="min-h-screen bg-background px-6 py-10 md:py-16">
-      <div className="max-w-6xl mx-auto">
+      <div className="max-w-6xl mx-auto flex flex-col">
         <Link
           href="/"
           className="inline-flex items-center gap-2 text-sm font-medium text-muted-foreground hover:text-primary transition-colors mb-8"
@@ -59,7 +59,7 @@ export default function ProjectsPage() {
           </p>
         </div>
 
-        <div className="inline-flex flex-wrap justify-center bg-neutral-100 p-1.5 rounded-full border border-neutral-200 mb-10 gap-1 mx-auto">
+        <div className="inline-flex flex-wrap text-center justify-center bg-neutral-100 p-1.5 rounded-full border border-neutral-200 mb-10 gap-1 mx-auto">
           {PROJECT_CATEGORY_FILTERS.map((tab) => (
             <button
               key={tab.id}
