@@ -54,8 +54,11 @@ export default function ProjectsPage() {
         <div className="mb-10 text-center">
           <p className="text-xs font-mono tracking-widest text-primary uppercase mb-3">Projects</p>
           <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">All Projects</h1>
-          <p className="text-muted-foreground max-w-2xl mx-auto">
+          <p className="text-muted-foreground max-w-xl mx-auto">
             A broader collection of personal work across data analytics, machine learning, and AI-focused products.
+          </p>
+          <p className="text-[12px] mt-4 text-rose-400">
+            *Some of the projects cannot be previewed due to their confidential data.
           </p>
         </div>
 
@@ -135,7 +138,7 @@ export default function ProjectsPage() {
                     rel="noreferrer"
                     className="inline-flex items-center justify-center gap-2 text-sm font-medium text-white bg-primary border border-primary rounded-xl px-4 py-2 transition-colors hover:bg-primary/90"
                   >
-                    Live Demo
+                    Preview
                     <ExternalLink size={14} />
                   </a>
                 </div>

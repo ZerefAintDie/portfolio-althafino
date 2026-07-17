@@ -100,7 +100,7 @@ export function Projects() {
                         className="text-primary mt-5 hover:text-primary transition-colors"
                         aria-label="Live demo"
                     >
-                        <div className="text-center text-sm font-medium text-white bg-primary border border-primary rounded-xl px-4 py-2 transition-colors hover:bg-primary/90">Live Demo</div>
+                        <div className="text-center text-sm font-medium text-white bg-primary border border-primary rounded-xl px-4 py-2 transition-colors hover:bg-primary/90">Preview</div>
                     </a>
                 </div>
               </article>

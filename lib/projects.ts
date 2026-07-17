@@ -1,4 +1,4 @@
-export type ProjectCategory = "data" | "ml";
+export type ProjectCategory = "data" | "ml" | "others";
 
 export type ProjectItem = {
   title: string;
@@ -16,6 +16,7 @@ export const PROJECT_CATEGORY_FILTERS = [
   { id: "all", label: "All" },
   { id: "data", label: "Data Analytics" },
   { id: "ml", label: "Machine Learning & AI" },
+  { id: "others", label: "Others" },
 ] as const;
 
 export const PROJECTS: ProjectItem[] = [
@@ -42,6 +43,17 @@ export const PROJECTS: ProjectItem[] = [
     demo: "https://telco-churn-prediction-althafino.streamlit.app",
   },
   {
+    title: "MHTax: Tax Court Case Analyzer",
+    category: "ml",
+    tag: "RAG",
+    tagColor: "bg-blue-100 text-blue-700",
+    desc: "RAG-based web app for analyzing Indonesian tax court cases, extracting key insights, and visualizing trends in legal decisions.",
+    stack: ["Python", "RAG", "React"],
+    image: "/projects/mhtax1.png",
+    github: "#",
+    demo: "#",
+  },
+  {
     title: "RAG Based QnA System",
     category: "ml",
     tag: "RAG",
@@ -53,35 +65,35 @@ export const PROJECTS: ProjectItem[] = [
     demo: "#",
   },
   {
-    title: "Sales Performance Dashboard: Executive BI",
+    title: "IMDB Dashboard: ETL and Interactive Visualization",
     category: "data",
     tag: "Dashboard",
     tagColor: "bg-amber-100 text-amber-700",
-    desc: "Interactive sales dashboard focusing on KPI monitoring, regional performance, and business trend storytelling for stakeholders.",
-    stack: ["SQL", "Power BI", "Excel", "Data Modeling"],
-    image: "/projects/dashboard.png",
+    desc: "ETL pipeline for IMDB data ingestion, transformation, and visualization, enabling insights into movie trends, ratings, and industry patterns.",
+    stack: ["Python", "SQL", "Power BI"],
+    image: "/projects/imdb_dashboard.png",
     github: "#",
     demo: "#",
   },
   {
-    title: "Data Pipeline: ETL and Warehouse Flow",
-    category: "data",
-    tag: "Pipeline",
-    tagColor: "bg-rose-100 text-rose-700",
-    desc: "End-to-end data pipeline built to collect, transform, and load structured business data into analytics-ready tables.",
-    stack: ["Python", "SQL", "Pandas", "PostgreSQL"],
-    image: "/projects/pipeline.png",
-    github: "#",
-    demo: "#",
-  },
-  {
-    title: "Customer Insight Analysis: SQL + Analytics",
+    title: "Nusantara Solution Analysis: SQL + Analytics",
     category: "data",
     tag: "SQL",
     tagColor: "bg-emerald-100 text-emerald-700",
     desc: "Analytics project centered on customer behavior analysis, segmentation, and insight extraction using SQL-driven workflows.",
-    stack: ["SQL", "SQLite", "Visualization", "Reporting"],
-    image: "/projects/sql_analytics.png",
+    stack: ["SQL", "SQL Server", "Reporting"],
+    image: "/projects/nusantara.png",
+    github: "#",
+    demo: "#",
+  },
+  {
+    title: "MHKorp: Knowledge Management System",
+    category: 'others',
+    tag: "WEB APP",
+    tagColor: "bg-rose-100 text-rose-700",
+    desc: "Web application for managing and sharing knowledge within the organization.",
+    stack: ["Vite", "TypeScript", "JavaScript", "React"],
+    image: "/projects/mhkorp.png",
     github: "#",
     demo: "#",
   },
