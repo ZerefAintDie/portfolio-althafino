@@ -102,7 +102,7 @@ export const TIMELINE = [
     type: "work",
     icon: Briefcase,
     period: "Feb 2026 - Jul 2026",
-    title: "Frontend & Data Science Intern",
+    title: "Data Science & Web Dev Intern",
     org: "KAP Hikmah & Arief",
     location: "Yogyakarta, Indonesia",
     desc: "Worked on frontend development and data science projects, contributing to the creation of interactive dashboards and RAG based chatbot.",
