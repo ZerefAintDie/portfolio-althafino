@@ -51,7 +51,7 @@ export const PROJECTS: ProjectItem[] = [
     stack: ["Python", "RAG", "React"],
     image: "/projects/mhtax1.png",
     github: "#",
-    demo: "#",
+    demo: "https://mhtax.tech/login",
   },
   {
     title: "RAG Based QnA System",
@@ -95,6 +95,6 @@ export const PROJECTS: ProjectItem[] = [
     stack: ["Vite", "TypeScript", "JavaScript", "React"],
     image: "/projects/mhkorp.png",
     github: "#",
-    demo: "#",
+    demo: "https://mhkorp.com/login",
   },
 ];
