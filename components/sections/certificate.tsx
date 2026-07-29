@@ -15,7 +15,7 @@ export function Certificate() {
         : CERTIFICATE.filter((s) => s.category === activeTab);
 
     return (
-    <section id="certificates" className="py-28 px-6 bg-background z-0 relative overflow-hidden">
+    <section id="certificates" className="py-28 px-6 bg-background relative overflow-hidden">
     {/* Subtle grid background - Tambahkan z-0 agar selalu di paling belakang */}
       <div
         className="pointer-events-none absolute inset-0 z-0 opacity-[0.03]"
@@ -26,7 +26,7 @@ export function Certificate() {
         }}
       />
 
-      <div className="max-w-6xl mx-auto">
+      <div className="max-w-6xl mx-auto relative z-10">
         <FadeIn>
           <p className="text-xs font-mono tracking-widest text-primary uppercase mb-3">certificate</p>
           <h2
