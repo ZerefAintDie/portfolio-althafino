@@ -41,7 +41,7 @@ export function Skills() {
         </div>
 
         {/* Container Grid dengan min-height untuk stabilitas */}
-        <div className="min-h-[400px] w-full">
+        <div className="min-h-100 w-full">
           <AnimatePresence mode="wait">
             <motion.div
               key={activeTab} 

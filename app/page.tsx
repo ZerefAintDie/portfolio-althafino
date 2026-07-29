@@ -4,6 +4,7 @@ import { Hero } from "../components/sections/hero";
 import { Skills } from "../components/sections/skills";
 import { Experience } from "../components/sections/experience";
 import { Projects } from "../components/sections/projects";
+import { Certificate } from "../components/sections/certificate"
 import { Contact } from "../components/sections/contact";
 import { Footer } from "../components/sections/footer";
 
@@ -21,6 +22,8 @@ export default function App() {
         <Skills />
         <Experience />
         <Projects />
+        <Certificate />
+        
         <Contact />
       </main>
       <Footer />

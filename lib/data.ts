@@ -9,6 +9,7 @@ export const NAV_LINKS = [
   { label: "Skills", href: "#skills" },
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
+  { label: "Certificates", href: "#certificates" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -75,10 +76,28 @@ export const TIMELINE = [
     type: "edu",
     icon: GraduationCap,
     period: "2023 - Present",
-    title: "B.Sc. Data Science",
+    title: "B.Sc. Data Science (3.79 GPA)",
     org: "Universitas Sebelas Maret (UNS)",
     location: "Surakarta, Indonesia",
     desc: "Focusing on applied statistics, machine learning, and data-driven decision making. Active in the campus data science community.",
+  },
+  {
+    type: "edu",
+    icon: GraduationCap,
+    period: "Aug 2024 - Dec 2024",
+    title: "Teaching Assistant - Computer Organization and Architecture",
+    org: "Universitas Sebelas Maret (UNS)",
+    location: "Surakarta, Indonesia",
+    desc: "Assisted in teaching sessions on basic computer architecture. Conducted experiments on hardware performance and optimization.",
+  },
+  {
+    type: "edu",
+    icon: GraduationCap,
+    period: "May 2025",
+    title: "Live Class Mentor - Database Design and Implementation",
+    org: "Universitas Sebelas Maret (UNS)",
+    location: "Surakarta, Indonesia",
+    desc: "Served as a Liveclass Mentor for the Database Design and Implementation course, guiding participants in understanding database concepts, relational database design, normalization, ERD creation, and SQL implementation.",
   },
   {
     type: "edu",
@@ -109,4 +128,136 @@ export const TIMELINE = [
   },
 ];
 
+// Certificate
 
+export const CERTIFICATE_CATEGORY_FILTERS = [
+  { id: "all", label: "All" },
+  { id: "comps", label: "Competition" },
+  { id: "org", label: "Organization" },
+  { id: "assist", label: "Assistance" },
+  { id: "event", label: "Events" },
+] as const;
+
+export type CertificateCategory = "org" | "comps" | "assist" | "event";
+
+export type CertificateItem = {
+  title: string;
+  category: CertificateCategory;
+  tag: string;
+  tagColor: string;
+  loc: string;
+  desc: string;
+  image: string;
+};
+
+
+export const CERTIFICATE: CertificateItem[] = [
+  {
+    title: 'Statistics Competition - Dokter Data UNDIP 2024',
+    category: "comps",
+    tag:'Competition',
+    tagColor: 'bg-red-100 text-red-700',
+    loc: 'Semarang, Jawa Tengah',
+    desc: 'Answering questions and solving problems using traditional statistical methods.',
+    image: '/certificates/Dokter Data.png'
+  },
+  {
+    title: 'Data Science Competition - DAC ITS 2025',
+    category: "comps",
+    tag:'Competition',
+    tagColor: 'bg-red-100 text-red-700',
+    loc: 'Surabaya, Jawa Timur',
+    desc: 'Developed NLP models to solve real-world analysis challenges.',
+    image: '/certificates/DAC.jpg'
+  },
+  {
+    title: 'Data Science Competition - Datathon UI 2025',
+    category: "comps",
+    tag:'Competition',
+    tagColor: 'bg-red-100 text-red-700',
+    loc: 'Depok, Jawa Barat',
+    desc: 'Processed large scale datasets and delivered data-driven business insights.',
+    image: '/certificates/Datathon.png'
+  },
+  {
+    title: 'Data Science Competition - Gammafest IPB 2025',
+    category: "comps",
+    tag:'Competition',
+    tagColor: 'bg-red-100 text-red-700',
+    loc: 'Bogor, Jawa Barat',
+    desc: 'Competed in designing machine learning solutions to predict football team winner.',
+    image: '/certificates/Gammafest.jpg'
+  },
+  {
+    title: 'Data Visualization Competition - Pingfest UNS 2025',
+    category: "comps",
+    tag:'Competition',
+    tagColor: 'bg-red-100 text-red-700',
+    loc: 'Surakarta, Jawa Tengah',
+    desc: 'Created interactive dashboards and visual stories to communicate analytical insights.',
+    image: '/certificates/Datviz_Pingfest.png'
+  },
+  {
+    title: 'Coordinator of Curriculum Division - PKKMB FATISDA UNS 2025',
+    category: "org",
+    tag:'Organization',
+    tagColor: 'bg-violet-100 text-violet-700',
+    loc: 'Surakarta, Jawa Tengah',
+    desc: 'Led the curriculum division to design tasks for new students at PKKMB FATISDA event.',
+    image: '/certificates/Koor Kuri.png'
+  },
+  {
+    title: 'Coordinator of Media Division - Networking FATISDA UNS 2024',
+    category: "org",
+    tag:'Organization',
+    tagColor: 'bg-violet-100 text-violet-700',
+    loc: 'Surakarta, Jawa Tengah',
+    desc: 'Managed media publications and documentation workflows for the annual networking event.',
+    image: '/certificates/Panit Networking 2024.png'
+  },
+  {
+    title: 'Coordinator of Mentor Division - PKKMB FATISDA UNS 2024',
+    category: "org",
+    tag:'Organization',
+    tagColor: 'bg-violet-100 text-violet-700',
+    loc: 'Surakarta, Jawa Tengah',
+    desc: 'Supervised and guided mentor teams to assist new students throughout their first year.',
+    image: '/certificates/KoorKambing2024.png'
+  },
+  {
+    title: 'Staff of Curriculum Division - PKKMB FATISDA UNS 2024',
+    category: "org",
+    tag:'Organization',
+    tagColor: 'bg-violet-100 text-violet-700',
+    loc: 'Surakarta, Jawa Tengah',
+    desc: 'Assisted the curriculum division to design tasks for new students at PKKMB FATISDA event.',
+    image: '/certificates/Staff Kuri 2024.png'
+  },
+  {
+    title: 'Live Class Mentor - Database Design and Implementation',
+    category: "assist",
+    tag:'Assistance',
+    tagColor: 'bg-teal-100 text-teal-700',
+    loc: 'Surakarta, Jawa Tengah',
+    desc: 'Mentored students in relational database concepts, SQL queries, and normalization techniques.',
+    image: '/certificates/LCUAS25_Fino.png'
+  },
+  {
+    title: 'ShareX',
+    category: "event",
+    tag:'Event',
+    tagColor: 'bg-amber-100 text-amber-700',
+    loc: 'Surakarta, Jawa Tengah',
+    desc: 'Participated in tech talks and collaborative sharing sessions focused on modern development.',
+    image: '/certificates/ShareX.png'
+  },
+  {
+    title: 'International Guest Lecture',
+    category: "event",
+    tag:'Event',
+    tagColor: 'bg-amber-100 text-amber-700',
+    loc: 'Surakarta, Jawa Tengah',
+    desc: 'Attended an international lecture gaining insights into integrated operations management.',
+    image: '/certificates/International Guest Lecture.png'
+  },
+]

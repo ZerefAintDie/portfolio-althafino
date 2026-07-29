@@ -60,8 +60,9 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="py-28 px-6 bg-background">
-      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
+    <section id="contact" className="py-28 px-6 bg-white relative overflow-hidden">
+      {/* Bungkus konten utama dengan relative z-10 agar berada di atas grid */}
+      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-start relative z-10">
         <FadeIn>
           <p className="text-xs font-mono tracking-widest text-primary uppercase mb-3">Contact</p>
           <h2

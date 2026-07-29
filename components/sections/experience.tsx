@@ -7,7 +7,18 @@ import { TIMELINE } from "../../lib/data";
 // ─── Experience & Education ───────────────────────────────────────────────────
 export function Experience() {
   return (
-    <section id="experience" className="py-28 px-6 bg-background">
+    <section id="experience" className="py-28 px-6 bg-background relative overflow-hidden">
+
+      {/* Subtle grid background */}
+      <div
+        className="pointer-events-none absolute inset-0 opacity-[0.03]"
+        style={{
+          backgroundImage:
+            "linear-gradient(#0f766e 1px, transparent 2px), linear-gradient(90deg, #0f766e 1px, transparent 2px)",
+          backgroundSize: "48px 48px",
+        }}
+      />
+
       <div className="max-w-3xl mx-auto">
         <FadeIn>
         <div className="text-center">
