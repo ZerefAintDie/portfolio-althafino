@@ -1,36 +1,11 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowLeft, ExternalLink } from "lucide-react";
-import { siGithub } from "simple-icons";
+import { ArrowLeft } from "lucide-react";
 import { PROJECTS, PROJECT_CATEGORY_FILTERS } from "../../lib/projects";
-
-function BrandIcon({
-  icon,
-  size = 16,
-  className = "",
-}: {
-  icon: { path: string; title: string };
-  size?: number;
-  className?: string;
-}) {
-  return (
-    <svg
-      role="img"
-      viewBox="0 0 24 24"
-      width={size}
-      height={size}
-      fill="currentColor"
-      className={className}
-      aria-hidden="true"
-    >
-      <path d={icon.path} />
-    </svg>
-  );
-}
+import { ProjectCard } from "../../components/shared/ProjectCard";
 
 export default function ProjectsPage() {
   const [activeTab, setActiveTab] = useState("all");
@@ -58,7 +33,7 @@ export default function ProjectsPage() {
             A broader collection of personal work across data analytics, machine learning, and AI-focused products.
           </p>
           <p className="text-[12px] mt-4 text-rose-400">
-            *Some of the projects cannot be previewed due to their confidential data.
+            *Some projects are shown as screenshots because their data is confidential or they are not hosted online.
           </p>
         </div>
 
@@ -88,61 +63,7 @@ export default function ProjectsPage() {
             className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6"
           >
             {filteredProjects.map((project) => (
-              <article
-                key={project.title}
-                className="group border border-border rounded-2xl overflow-hidden hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5 transition-all duration-300 bg-white flex flex-col"
-              >
-                <div className="overflow-hidden h-44 bg-muted">
-                  <Image
-                    src={project.image}
-                    alt={project.title}
-                    width={400}
-                    height={200}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                </div>
-
-                <div className="p-6 flex flex-col flex-1">
-                  <div className="flex items-start justify-between mb-3">
-                    <span className={`text-xs font-semibold px-2.5 py-1 rounded-full ${project.tagColor}`}>
-                      {project.tag}
-                    </span>
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="text-muted-foreground hover:text-foreground transition-colors"
-                      aria-label="GitHub repo"
-                    >
-                      <BrandIcon icon={siGithub} size={15} />
-                    </a>
-                  </div>
-
-                  <h3 className="font-semibold text-foreground text-md leading-snug mb-2">{project.title}</h3>
-                  <p className="text-xs text-muted-foreground leading-relaxed mb-4 flex-1">{project.desc}</p>
-
-                  <div className="flex flex-wrap gap-1.5 mb-4">
-                    {project.stack.map((stack) => (
-                      <span
-                        key={stack}
-                        className="text-[10px] font-mono px-2 py-0.5 rounded bg-muted text-muted-foreground"
-                      >
-                        {stack}
-                      </span>
-                    ))}
-                  </div>
-
-                  <a
-                    href={project.demo}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center justify-center gap-2 text-sm font-medium text-white bg-primary border border-primary rounded-xl px-4 py-2 transition-colors hover:bg-primary/90"
-                  >
-                    Preview
-                    <ExternalLink size={14} />
-                  </a>
-                </div>
-              </article>
+              <ProjectCard key={project.title} project={project} />
             ))}
           </motion.div>
         </AnimatePresence>
